@@ -1,0 +1,73 @@
+{
+  "console": {
+    "logColors": {
+      "enabled": true
+    },
+    "softWrap": false
+  },
+  "files": {
+    "fileTypes": {
+      "groovy": {
+        "hashbangs": [],
+        "patterns": [],
+        "removedPatterns": [
+          "*.groovy"
+        ]
+      },
+      "java": {
+        "hashbangs": [],
+        "patterns": [
+          "*.groovy"
+        ],
+        "removedPatterns": []
+      }
+    }
+  },
+  "general": {
+    "openProjectIn": "new"
+  },
+  "languages": {
+    "java": {
+      "languageLevel": "21",
+      "maven": {
+        "delegateBuild": true,
+        "runTestsUsing": "maven",
+        "updateSnapshots": true
+      }
+    }
+  },
+  "notifications": {
+    "groups": {
+      "plugins": {
+        "display": "none",
+        "log": true
+      },
+      "run": {
+        "display": "none",
+        "log": true
+      },
+      "system": {
+        "display": "none",
+        "log": true
+      },
+      "tools": {
+        "display": "none",
+        "log": true
+      }
+    }
+  },
+  "terminal": {
+    "fallbackFontFamily": "Microsoft YaHei Mono",
+    "fontSize": 15,
+    "useEditorFont": false
+  },
+  "vcs": {
+    "commit": {
+      "analyzeCode": false,
+      "postponeSlowChecks": false
+    },
+    "git": {
+      "updateMethod": "rebase"
+    }
+  }
+}

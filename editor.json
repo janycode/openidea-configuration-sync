@@ -1,0 +1,392 @@
+{
+  "editor": {
+    "appearance": {
+      "intentionBulb": true,
+      "methodSeparators": true,
+      "rainbowIndentGuides": true,
+      "rainbowIndentGuidesFill": false
+    },
+    "codeEditing": {
+      "quickDocDelay": 250
+    },
+    "codeStyle": {
+      "hardWrapAt": 110,
+      "languages": {
+        "java": {
+          "lineCommentAtFirstColumn": false
+        }
+      }
+    },
+    "colorScheme": "custom-4d26b526-dfb8-4bb0-b178-32ad5bf009da",
+    "completion": {
+      "showDocumentation": true
+    },
+    "customSchemes": {
+      "custom-4d26b526-dfb8-4bb0-b178-32ad5bf009da": {
+        "attributes": {
+          "ansiBlue": {
+            "foreground": "#5394ec"
+          },
+          "ansiCyan": {
+            "foreground": "#006969"
+          },
+          "ansiMagenta": {
+            "foreground": "#983498"
+          },
+          "ansiRed": {
+            "foreground": "#ff6b68"
+          },
+          "caret": {
+            "foreground": "#bbbbbb"
+          },
+          "className": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": true
+          },
+          "consoleBackground": {
+            "background": "#272822"
+          },
+          "constant": {
+            "bold": false,
+            "foreground": "#ae81ff",
+            "italic": false
+          },
+          "diffChanged": {
+            "background": "#385570",
+            "errorStripeColor": "#43698d"
+          },
+          "diffConflict": {
+            "errorStripeColor": "#8f5247"
+          },
+          "diffDeleted": {
+            "background": "#484a4a",
+            "errorStripeColor": "#656e76"
+          },
+          "diffInserted": {
+            "background": "#294436",
+            "errorStripeColor": "#447152"
+          },
+          "docComment": {
+            "bold": false,
+            "foreground": "#75715e",
+            "italic": false
+          },
+          "docCommentMarkup": {
+            "bold": false,
+            "foreground": "#f92672",
+            "italic": false
+          },
+          "docCommentTag": {
+            "bold": false,
+            "foreground": "#75715e",
+            "italic": false
+          },
+          "error": {
+            "effect": "wave",
+            "effectColor": "#bc3f3c"
+          },
+          "escape": {
+            "bold": false,
+            "foreground": "#ae81ff",
+            "italic": false
+          },
+          "field": {
+            "bold": false,
+            "foreground": "#f8f8f2",
+            "italic": false
+          },
+          "folded": {
+            "background": "#61614d"
+          },
+          "functionCall": {
+            "bold": false,
+            "foreground": "#aad742",
+            "italic": false
+          },
+          "functionDeclaration": {
+            "bold": true,
+            "foreground": "#b5fd26",
+            "italic": false
+          },
+          "globalVariable": {
+            "bold": false,
+            "foreground": "#f9faf4",
+            "italic": false
+          },
+          "gutter": {
+            "background": "#272822"
+          },
+          "identifier": {
+            "bold": false,
+            "foreground": "#f8f8f2",
+            "italic": false
+          },
+          "identifierUnderCaret": {
+            "background": "#505478"
+          },
+          "identifierUnderCaretWrite": {
+            "background": "#505478"
+          },
+          "indentGuide": {
+            "foreground": "#383830"
+          },
+          "invalid": {
+            "bold": false,
+            "foreground": "#ff0000",
+            "italic": false
+          },
+          "java.abstractClass": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": true
+          },
+          "java.docCommentTagValue": {
+            "bold": false,
+            "foreground": "#b1b2fc",
+            "italic": false
+          },
+          "java.enum": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": true
+          },
+          "java.instanceField": {
+            "bold": false,
+            "foreground": "#e344dd",
+            "italic": false
+          },
+          "java.instanceFinalField": {
+            "bold": true,
+            "foreground": "#e344dd",
+            "italic": false
+          },
+          "java.interface": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": false
+          },
+          "java.staticField": {
+            "bold": false,
+            "foreground": "#e344dd",
+            "italic": true
+          },
+          "java.staticFinalField": {
+            "bold": true,
+            "foreground": "#e344dd",
+            "italic": true
+          },
+          "java.string": {
+            "bold": false,
+            "foreground": "#fffb53",
+            "italic": false
+          },
+          "java.typeParameter": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": false
+          },
+          "javascript.globalVariable": {
+            "bold": true,
+            "foreground": "#de0ff4",
+            "italic": true
+          },
+          "javascript.identifier": {
+            "bold": false,
+            "foreground": "#509f9f",
+            "italic": false
+          },
+          "javascript.instanceMethod": {
+            "bold": false,
+            "foreground": "#a2a260",
+            "italic": false
+          },
+          "javascript.interface": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": true
+          },
+          "keyword": {
+            "bold": false,
+            "foreground": "#f92672",
+            "italic": false
+          },
+          "lineComment": {
+            "bold": false,
+            "foreground": "#75715e",
+            "italic": false
+          },
+          "metadata": {
+            "bold": false,
+            "foreground": "#a66a0a",
+            "italic": false
+          },
+          "methodSeparator": {
+            "foreground": "#5b5a4e"
+          },
+          "number": {
+            "bold": false,
+            "foreground": "#ae81ff",
+            "italic": false
+          },
+          "operator": {
+            "bold": false,
+            "italic": false
+          },
+          "parameter": {
+            "bold": false,
+            "foreground": "#66d9ef",
+            "italic": true
+          },
+          "predefined": {
+            "bold": false,
+            "foreground": "#ae81ff",
+            "italic": false
+          },
+          "pyBuiltin": {
+            "bold": false,
+            "effect": "none",
+            "foreground": "#4b4bef",
+            "italic": false
+          },
+          "pyKeywordArg": {
+            "bold": false,
+            "effect": "none",
+            "foreground": "#b54aec",
+            "italic": false
+          },
+          "regexp": {
+            "bold": false,
+            "foreground": "#7274ff",
+            "italic": false
+          },
+          "rightMargin": {
+            "foreground": "#323232"
+          },
+          "searchResult": {
+            "background": "#505478"
+          },
+          "searchResultCurrent": {
+            "background": "#919191"
+          },
+          "selection": {
+            "background": "#61614d"
+          },
+          "staticField": {
+            "bold": false,
+            "foreground": "#f8f8f2",
+            "italic": false
+          },
+          "string": {
+            "bold": false,
+            "foreground": "#e6db74",
+            "italic": false
+          },
+          "text": {
+            "background": "#272822",
+            "foreground": "#f8f8f2"
+          },
+          "todo": {
+            "bold": false,
+            "foreground": "#a8c023",
+            "italic": true
+          },
+          "unused": {
+            "foreground": "#808080"
+          },
+          "warning": {
+            "effect": "wave",
+            "effectColor": "#8a4e0a"
+          },
+          "whitespaces": {
+            "foreground": "#505050"
+          }
+        },
+        "name": "Monokai Sublime Text 3",
+        "parent": "dark"
+      }
+    },
+    "encodings": {
+      "nativeToAscii": true,
+      "properties": "utf-8",
+      "utf8Bom": "windows"
+    },
+    "fallbackFont": "Microsoft YaHei Mono",
+    "folding": {
+      "docComments": true
+    },
+    "fontSize": 16,
+    "general": {
+      "softWrapFiles": "*.md; *.txt; *.rst; *.adoc; *.*"
+    },
+    "inlay": {
+      "codeVision": false,
+      "codeVisionAuthor": false,
+      "codeVisionUsages": false,
+      "parameters": false,
+      "types": false
+    },
+    "lineHeight": 22,
+    "smartKeys": {
+      "insertDocStub": true
+    },
+    "softWrap": false,
+    "tabs": {
+      "placement": "left",
+      "showCloseButton": false,
+      "showExtension": false
+    }
+  },
+  "inspections": {
+    "default": {
+      "builtin:spelling": {
+        "enabled": false,
+        "options": {
+          "processCode": true,
+          "processComments": true,
+          "processLiterals": true
+        },
+        "severity": "typo"
+      },
+      "java:missing-serial-version": {
+        "enabled": true
+      },
+      "lsp:pylsp:E265": {
+        "enabled": false
+      },
+      "lsp:pylsp:E302": {
+        "enabled": false
+      },
+      "lsp:pylsp:E501": {
+        "enabled": false
+      },
+      "lsp:pylsp:N802": {
+        "enabled": false
+      },
+      "lsp:pylsp:N803": {
+        "enabled": false
+      },
+      "lsp:pylsp:N806": {
+        "enabled": false
+      },
+      "lsp:ruff:E265": {
+        "enabled": false
+      },
+      "lsp:ruff:E302": {
+        "enabled": false
+      },
+      "lsp:ruff:E501": {
+        "enabled": false
+      },
+      "lsp:ruff:N802": {
+        "enabled": false
+      },
+      "lsp:ruff:N803": {
+        "enabled": false
+      },
+      "lsp:ruff:N806": {
+        "enabled": false
+      }
+    }
+  }
+}

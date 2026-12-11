@@ -1,0 +1,21 @@
+{
+  "7dcc94e5-57c0-46aa-9bb3-bcb46a0bc116": {
+    "acoradd.mapstruct": "MapStruct Support",
+    "aritti.spring-boot": "Spring Boot Tools",
+    "aritti.spring-data": "Spring Data Tools",
+    "aritti.spring-runtime": "Spring Runtime Insight",
+    "aritti.spring-web": "Spring Endpoints Tools",
+    "awmirs.markdawn": "Markdawn",
+    "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
+    "fgbg.mori": "Mori",
+    "fsantomero.maven-helper": "Maven Helper",
+    "jiusi.everytools": "EveryTools",
+    "jiusi.mybatis-log": "MyBatis Log",
+    "lidengyin.apifox-sync": "Apifox Sync",
+    "nikohxx.show-comment": "Show Comment",
+    "openidea.mybatis": "MyBatis Navigator",
+    "rock.grails": "Grails Navigator",
+    "ruyimg.translation": "Translation",
+    "solhovoy.grep-console": "Grep Console"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "customKeymaps": {
+    "custom.macos-copy": {
+      "name": "macOS copy",
+      "overrides": {
+        "code.completion": [
+          "Alt+/"
+        ],
+        "code.cyclicExpandWord": []
+      },
+      "parent": "intellij-macos"
+    },
+    "custom.windows-copy": {
+      "name": "Windows copy",
+      "overrides": {
+        "code.collapseDocComments": [
+          "Ctrl+Alt+Shift+O"
+        ],
+        "code.completion": [
+          "Alt+/"
+        ],
+        "code.cyclicExpandWord": [],
+        "navigate.superMethod": [],
+        "plugin.nikohxx.show-comment.toggle-line-end": [
+          "Alt+S"
+        ]
+      },
+      "parent": "intellij-windows"
+    }
+  },
+  "keymap": "custom.windows-copy",
+  "keymapOverrides": {
+    "plugin.nikohxx.show-comment.toggle": [
+      "Alt+S"
+    ]
+  }
+}

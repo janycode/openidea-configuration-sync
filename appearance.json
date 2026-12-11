@@ -1,0 +1,29 @@
+{
+  "appearance": {
+    "accent": "#3871e1",
+    "compactMode": true,
+    "locale": "zh",
+    "mainToolbar": {
+      "center": [],
+      "hidden": [
+        "agents.newTask"
+      ],
+      "left": [
+        "project",
+        "vcs.branch"
+      ],
+      "right": [
+        "build.project",
+        "run.widget",
+        "action:navigate.searchEverywhere"
+      ]
+    },
+    "showToolWindowNames": false,
+    "smallTreeIndents": true,
+    "theme": "plugin:boenkkk.monokai-flat-fancy/default",
+    "uiFontFallback": "Segoe UI Variable Text",
+    "uiFontFamily": "Segoe UI Variable Text",
+    "uiFontSize": 14,
+    "useCustomFont": true
+  }
+}
