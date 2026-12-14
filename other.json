@@ -50,6 +50,10 @@
         "display": "none",
         "log": true
       },
+      "systemHotkeys": {
+        "display": "none",
+        "log": true
+      },
       "tools": {
         "display": "none",
         "log": true
