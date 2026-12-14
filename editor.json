@@ -17,6 +17,7 @@
         }
       }
     },
+    "colorOverrides": {},
     "colorScheme": "custom-4d26b526-dfb8-4bb0-b178-32ad5bf009da",
     "completion": {
       "showDocumentation": true
@@ -328,7 +329,7 @@
     },
     "lineHeight": 22,
     "rainbowBrackets": true,
-    "semanticHighlighting": true,
+    "semanticHighlighting": false,
     "showWhitespace": false,
     "smartKeys": {
       "insertDocStub": true
