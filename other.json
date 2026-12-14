@@ -24,7 +24,8 @@
     }
   },
   "general": {
-    "openProjectIn": "new"
+    "openProjectIn": "new",
+    "showWhatsNewAfterUpdate": true
   },
   "languages": {
     "java": {
