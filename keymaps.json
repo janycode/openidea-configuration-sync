@@ -20,6 +20,9 @@
           "Alt+/"
         ],
         "code.cyclicExpandWord": [],
+        "navigate.gotoEndpoint": [
+          "Ctrl+Alt+\\"
+        ],
         "navigate.superMethod": [],
         "plugin.nikohxx.show-comment.toggle-line-end": [
           "Alt+S"
