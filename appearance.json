@@ -21,7 +21,7 @@
     "showToolWindowNames": false,
     "smallTreeIndents": true,
     "theme": "plugin:boenkkk.monokai-flat-fancy/default",
-    "uiFontFallback": "Segoe UI Variable Text",
+    "uiFontFallback": "Microsoft YaHei Mono",
     "uiFontFamily": "Segoe UI Variable Text",
     "uiFontSize": 14,
     "useCustomFont": true

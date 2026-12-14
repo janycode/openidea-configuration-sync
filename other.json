@@ -1,4 +1,8 @@
 {
+  "agents": {
+    "codeFontFallback": "Microsoft YaHei Mono",
+    "codeUseDefaultFont": false
+  },
   "console": {
     "logColors": {
       "enabled": true
