@@ -334,7 +334,8 @@
     "tabs": {
       "placement": "left",
       "showCloseButton": false,
-      "showExtension": false
+      "showExtension": false,
+      "showFileIcon": true
     }
   },
   "inspections": {
