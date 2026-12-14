@@ -20,7 +20,8 @@
     "colorOverrides": {
       "custom-4d26b526-dfb8-4bb0-b178-32ad5bf009da": {
         "parameter": {
-          "foreground": "#ed8752"
+          "foreground": "#ed8752",
+          "italic": false
         }
       }
     },
