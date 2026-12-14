@@ -2,6 +2,19 @@
   "appearance": {
     "accent": "#3871e1",
     "compactMode": true,
+    "fileIconTheme": "song-cc-rock.extra-icons/extra-icons",
+    "fileIconThemeOptions": {
+      "song-cc-rock.extra-icons/extra-icons": {
+        "choices": {},
+        "fileIconsForCode": false,
+        "groups": {},
+        "hideFiles": false,
+        "hideFolders": false,
+        "hidePsiIcons": false,
+        "hideUiIcons": false,
+        "hollowFolders": false
+      }
+    },
     "locale": "zh",
     "mainToolbar": {
       "center": [],
