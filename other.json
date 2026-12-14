@@ -79,7 +79,7 @@
   "vcs": {
     "commit": {
       "analyzeCode": false,
-      "postponeSlowChecks": false
+      "postponeSlowChecks": true
     },
     "git": {
       "updateMethod": "rebase"
