@@ -1,7 +1,9 @@
 {
   "agents": {
     "codeFontFallback": "Microsoft YaHei Mono",
-    "codeUseDefaultFont": false
+    "codeUseDefaultFont": false,
+    "fitWindowWidth": true,
+    "showCost": true
   },
   "console": {
     "logColors": {
