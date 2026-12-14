@@ -329,6 +329,7 @@
     "lineHeight": 22,
     "rainbowBrackets": true,
     "semanticHighlighting": true,
+    "showWhitespace": false,
     "smartKeys": {
       "insertDocStub": true
     },
