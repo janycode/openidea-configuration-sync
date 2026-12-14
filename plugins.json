@@ -3,6 +3,7 @@
     "acoradd.mapstruct": "MapStruct Support",
     "aritti.spring-boot": "Spring Boot Tools",
     "aritti.spring-data": "Spring Data Tools",
+    "aritti.spring-osgi": "Spring OSGi",
     "aritti.spring-runtime": "Spring Runtime Insight",
     "aritti.spring-web": "Spring Endpoints Tools",
     "awmirs.markdawn": "Markdawn",
