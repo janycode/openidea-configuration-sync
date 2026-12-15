@@ -1,6 +1,7 @@
 {
   "7dcc94e5-57c0-46aa-9bb3-bcb46a0bc116": {
     "acoradd.mapstruct": "MapStruct Support",
+    "allon2.mybatis-helper": "MyBatis Helper",
     "aritti.spring-boot": "Spring Boot Tools",
     "aritti.spring-data": "Spring Data Tools",
     "aritti.spring-osgi": "Spring OSGi",
