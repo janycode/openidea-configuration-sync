@@ -30,7 +30,9 @@
     }
   },
   "general": {
+    "idleSeconds": 5,
     "openProjectIn": "new",
+    "saveOnIdle": true,
     "showWhatsNewAfterUpdate": true
   },
   "languages": {
