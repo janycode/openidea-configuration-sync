@@ -33,7 +33,8 @@
     "idleSeconds": 5,
     "openProjectIn": "new",
     "saveOnIdle": true,
-    "showWhatsNewAfterUpdate": true
+    "showWhatsNewAfterUpdate": true,
+    "updateChannel": "nightly"
   },
   "languages": {
     "java": {
