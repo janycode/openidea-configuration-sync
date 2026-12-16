@@ -75,7 +75,7 @@
   },
   "terminal": {
     "fallbackFontFamily": "Microsoft YaHei Mono",
-    "fontSize": 15,
+    "fontSize": 14,
     "useEditorFont": false
   },
   "vcs": {

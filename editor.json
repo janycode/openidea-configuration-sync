@@ -326,7 +326,7 @@
     "folding": {
       "docComments": true
     },
-    "fontSize": 16,
+    "fontSize": 15,
     "general": {
       "softWrapFiles": "*.md; *.txt; *.rst; *.adoc; *.*"
     },

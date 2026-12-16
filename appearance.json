@@ -35,7 +35,7 @@
     "theme": "plugin:boenkkk.monokai-flat-fancy/default",
     "uiFontFallback": "Microsoft YaHei Mono",
     "uiFontFamily": "Segoe UI Variable Text",
-    "uiFontSize": 14,
+    "uiFontSize": 13,
     "useCustomFont": true
   }
 }
