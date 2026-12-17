@@ -48,6 +48,10 @@
   },
   "notifications": {
     "groups": {
+      "lsp": {
+        "display": "none",
+        "log": true
+      },
       "plugins": {
         "display": "none",
         "log": true
