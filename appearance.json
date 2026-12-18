@@ -33,8 +33,8 @@
     "showToolWindowNames": false,
     "smallTreeIndents": true,
     "theme": "plugin:boenkkk.monokai-flat-fancy/default",
-    "uiFontFallback": "Microsoft YaHei Mono",
-    "uiFontFamily": "Segoe UI Variable Text",
+    "uiFontFallback": "Sans Serif Collection",
+    "uiFontFamily": "Sans Serif Collection",
     "uiFontSize": 14,
     "useCustomFont": true
   }
