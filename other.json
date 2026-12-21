@@ -12,22 +12,7 @@
     "softWrap": false
   },
   "files": {
-    "fileTypes": {
-      "groovy": {
-        "hashbangs": [],
-        "patterns": [],
-        "removedPatterns": [
-          "*.groovy"
-        ]
-      },
-      "java": {
-        "hashbangs": [],
-        "patterns": [
-          "*.groovy"
-        ],
-        "removedPatterns": []
-      }
-    }
+    "fileTypes": {}
   },
   "general": {
     "idleSeconds": 5,
