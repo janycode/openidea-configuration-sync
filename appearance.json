@@ -5,9 +5,7 @@
     "fileIconTheme": "song-cc-rock.extra-icons/extra-icons",
     "fileIconThemeOptions": {
       "song-cc-rock.extra-icons/extra-icons": {
-        "choices": {},
         "fileIconsForCode": false,
-        "groups": {},
         "hideFiles": false,
         "hideFolders": false,
         "hidePsiIcons": false,
