@@ -16,7 +16,10 @@
     "locale": "zh",
     "mainToolbar": {
       "center": [],
-      "hidden": [],
+      "hidden": [
+        "agents.newTask"
+      ],
+      "icons": {},
       "left": [
         "project",
         "vcs.branch"
@@ -24,8 +27,7 @@
       "right": [
         "build.project",
         "run.widget",
-        "action:navigate.searchEverywhere",
-        "agents.newTask"
+        "action:navigate.searchEverywhere"
       ]
     },
     "showToolWindowNames": false,
