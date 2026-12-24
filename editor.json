@@ -349,7 +349,8 @@
       "placement": "left",
       "showCloseButton": false,
       "showExtension": false,
-      "showFileIcon": true
+      "showFileIcon": true,
+      "tabLimit": 50
     }
   },
   "inspections": {
