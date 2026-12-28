@@ -41,9 +41,10 @@
     "java": {
       "languageLevel": "21",
       "maven": {
+        "daemon": true,
         "delegateBuild": true,
         "runTestsUsing": "maven",
-        "updateSnapshots": true
+        "updateSnapshots": false
       }
     }
   },
