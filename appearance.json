@@ -34,8 +34,8 @@
     "showToolWindowNames": false,
     "smallTreeIndents": true,
     "theme": "plugin:boenkkk.monokai-flat-fancy/default",
-    "uiFontFallback": "Sans Serif Collection",
-    "uiFontFamily": "Sans Serif Collection",
+    "uiFontFallback": "Microsoft YaHei UI",
+    "uiFontFamily": "Microsoft YaHei UI",
     "uiFontSize": 13,
     "useCustomFont": true
   }
