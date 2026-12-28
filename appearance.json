@@ -36,7 +36,7 @@
     "theme": "plugin:boenkkk.monokai-flat-fancy/default",
     "uiFontFallback": "Sans Serif Collection",
     "uiFontFamily": "Sans Serif Collection",
-    "uiFontSize": 14,
+    "uiFontSize": 13,
     "useCustomFont": true
   }
 }
