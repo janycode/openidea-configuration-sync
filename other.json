@@ -42,8 +42,8 @@
       "languageLevel": "21",
       "maven": {
         "daemon": true,
-        "delegateBuild": true,
-        "runTestsUsing": "maven",
+        "delegateBuild": false,
+        "runTestsUsing": "ide",
         "updateSnapshots": true
       }
     }
