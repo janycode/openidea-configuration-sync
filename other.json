@@ -35,15 +35,15 @@
     "openProjectIn": "new",
     "saveOnIdle": true,
     "showWhatsNewAfterUpdate": true,
-    "updateChannel": "stable"
+    "updateChannel": "nightly"
   },
   "languages": {
     "java": {
       "languageLevel": "21",
       "maven": {
         "daemon": true,
-        "delegateBuild": false,
-        "runTestsUsing": "ide",
+        "delegateBuild": true,
+        "runTestsUsing": "maven",
         "updateSnapshots": true
       }
     }
