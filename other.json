@@ -9,7 +9,7 @@
     "logColors": {
       "enabled": true
     },
-    "softWrap": false
+    "softWrap": true
   },
   "files": {
     "fileTypes": {
