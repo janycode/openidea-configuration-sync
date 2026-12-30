@@ -44,7 +44,7 @@
         "daemon": false,
         "delegateBuild": true,
         "runTestsUsing": "maven",
-        "updateSnapshots": true
+        "updateSnapshots": false
       }
     }
   },
