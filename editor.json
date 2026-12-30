@@ -4,7 +4,8 @@
       "intentionBulb": true,
       "methodSeparators": true,
       "rainbowIndentGuides": true,
-      "rainbowIndentGuidesFill": false
+      "rainbowIndentGuidesFill": false,
+      "renderDocComments": true
     },
     "codeEditing": {
       "quickDocDelay": 250
