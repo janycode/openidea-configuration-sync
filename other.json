@@ -31,6 +31,8 @@
   },
   "general": {
     "autoDownloadPluginUpdates": true,
+    "hibernateInactiveTabs": true,
+    "hibernateInactiveTabsMinutes": 10,
     "idleSeconds": 5,
     "openProjectIn": "new",
     "saveOnIdle": true,
