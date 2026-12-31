@@ -1,3 +1,4 @@
 {
-  "openidea.markdown.defaultMode": "editor"
+  "openidea.markdown.defaultMode": "editor",
+  "openidea.stripes.v1": "{\"left\":{\"width\":56},\"right\":{\"width\":56},\"moreSide\":\"left\"}"
 }
