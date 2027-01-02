@@ -36,6 +36,6 @@
     "uiFontFallback": "Microsoft YaHei UI",
     "uiFontFamily": "Microsoft YaHei UI",
     "uiFontSize": 13,
-    "useCustomFont": true
+    "useCustomFont": false
   }
 }
